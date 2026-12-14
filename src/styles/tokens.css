@@ -1,0 +1,39 @@
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial');
+  size-adjust: 106.5%;
+  ascent-override: 90.5%;
+  descent-override: 22.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'JetBrains Mono Fallback';
+  src: local('Consolas'), local('Courier New');
+  size-adjust: 109%;
+  ascent-override: 93%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+:root {
+  color-scheme: dark;
+
+  --bg: #0a0a0b;
+  --surface: rgba(17, 17, 20, 0.72);
+  --surface-hover: rgba(24, 24, 29, 0.86);
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text: #ededef;
+  --text-secondary: #a3a8b4;
+  --text-muted: #858c9b;
+  --accent-rgb: 198, 220, 255;
+
+  --font-sans: 'Inter', 'Inter Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'JetBrains Mono Fallback', ui-monospace, SFMono-Regular, monospace;
+
+  --container-max: 920px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+}
